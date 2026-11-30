@@ -47810,6 +47810,380 @@
           "category": "Protein"
         }
       ]
+    },
+    "2026-11-28_1493": {
+      "invoiceNo": "1493",
+      "date": "2026-11-28",
+      "dateTime": "2026/11/28 1:36 pm",
+      "subTotal": 2795.9,
+      "tax": 65.86,
+      "total": 2861.76,
+      "items": [
+        {
+          "upc": "76069502007",
+          "desc": "FZ VEG BROC FLORET 12/2LB",
+          "qty": 1,
+          "price": 2.99,
+          "category": "Frozen"
+        },
+        {
+          "upc": "76069502007",
+          "desc": "FZ VEG BROC FLORET 12/2LB",
+          "qty": 1,
+          "price": 2.99,
+          "category": "Frozen"
+        },
+        {
+          "upc": "76069502007",
+          "desc": "FZ VEG BROC FLORET 12/2LB",
+          "qty": 1,
+          "price": 2.99,
+          "category": "Frozen"
+        },
+        {
+          "upc": "76069502007",
+          "desc": "FZ VEG BROC FLORET 12/2LB",
+          "qty": 1,
+          "price": 2.99,
+          "category": "Frozen"
+        },
+        {
+          "upc": "76069502007",
+          "desc": "FZ VEG BROC FLORET 12/2LB",
+          "qty": 1,
+          "price": 2.99,
+          "category": "Frozen"
+        },
+        {
+          "upc": "9951131222",
+          "desc": "CAM BX 12X18X9 CLR",
+          "qty": 1,
+          "price": 32.65,
+          "category": "Other"
+        },
+        {
+          "upc": "9951131222",
+          "desc": "CAM BX 12X18X9 CLR",
+          "qty": 1,
+          "price": 32.65,
+          "category": "Other"
+        },
+        {
+          "upc": "9951131222",
+          "desc": "CAM BX 12X18X9 CLR",
+          "qty": 1,
+          "price": 32.65,
+          "category": "Other"
+        },
+        {
+          "upc": "9951132585",
+          "desc": "CAM PAN 1/1X6 CLR",
+          "qty": 1,
+          "price": 24.39,
+          "category": "Other"
+        },
+        {
+          "upc": "9951132585",
+          "desc": "CAM PAN 1/1X6 CLR",
+          "qty": 1,
+          "price": 24.39,
+          "category": "Other"
+        },
+        {
+          "upc": "9951132585",
+          "desc": "CAM PAN 1/1X6 CLR",
+          "qty": 1,
+          "price": 24.39,
+          "category": "Other"
+        },
+        {
+          "upc": "9951132585",
+          "desc": "CAM PAN 1/1X6 CLR",
+          "qty": 1,
+          "price": 24.39,
+          "category": "Other"
+        },
+        {
+          "upc": "9951132588",
+          "desc": "LEX PAN FULL       8IN",
+          "qty": 1,
+          "price": 32.15,
+          "category": "Other"
+        },
+        {
+          "upc": "9951132588",
+          "desc": "LEX PAN FULL       8IN",
+          "qty": 1,
+          "price": 32.15,
+          "category": "Other"
+        },
+        {
+          "upc": "9951132588",
+          "desc": "LEX PAN FULL       8IN",
+          "qty": 1,
+          "price": 32.15,
+          "category": "Other"
+        },
+        {
+          "upc": "9951132588",
+          "desc": "LEX PAN FULL       8IN",
+          "qty": 1,
+          "price": 32.15,
+          "category": "Other"
+        },
+        {
+          "upc": "9951132588",
+          "desc": "LEX PAN FULL       8IN",
+          "qty": 1,
+          "price": 32.15,
+          "category": "Other"
+        },
+        {
+          "upc": "81294400773",
+          "desc": "PAN FULL 6IN",
+          "qty": 1,
+          "price": 115.89,
+          "category": "Other"
+        },
+        {
+          "upc": "81294400773",
+          "desc": "PAN FULL 6IN",
+          "qty": 1,
+          "price": 115.89,
+          "category": "Other"
+        },
+        {
+          "upc": "7127035817",
+          "desc": "CHZ PANEER LOAF    5#",
+          "qty": 1,
+          "price": 83.95,
+          "category": "Dairy"
+        },
+        {
+          "upc": "76069502007",
+          "desc": "FZ VEG BROC FLORET 12/2LB",
+          "qty": 1,
+          "price": 2.99,
+          "category": "Frozen"
+        },
+        {
+          "upc": "76069500575",
+          "desc": "YOGURT PLN JF 32#",
+          "qty": 1,
+          "price": 37.05,
+          "category": "Dairy"
+        },
+        {
+          "upc": "76069500575",
+          "desc": "YOGURT PLN JF 32#",
+          "qty": 1,
+          "price": 37.05,
+          "category": "Dairy"
+        },
+        {
+          "upc": "76069500575",
+          "desc": "YOGURT PLN JF 32#",
+          "qty": 1,
+          "price": 37.05,
+          "category": "Dairy"
+        },
+        {
+          "upc": "76069500575",
+          "desc": "YOGURT PLN JF 32#",
+          "qty": 1,
+          "price": 37.05,
+          "category": "Dairy"
+        },
+        {
+          "upc": "76069500575",
+          "desc": "YOGURT PLN JF 32#",
+          "qty": 1,
+          "price": 37.05,
+          "category": "Dairy"
+        },
+        {
+          "upc": "76069502775",
+          "desc": "KIT PS BLK 4PC",
+          "qty": 1,
+          "price": 22.39,
+          "category": "Supplies"
+        },
+        {
+          "upc": "76069502775",
+          "desc": "KIT PS BLK 4PC",
+          "qty": 1,
+          "price": 22.39,
+          "category": "Supplies"
+        },
+        {
+          "upc": "76069502775",
+          "desc": "KIT PS BLK 4PC",
+          "qty": 1,
+          "price": 22.39,
+          "category": "Supplies"
+        },
+        {
+          "upc": "76069502775",
+          "desc": "KIT PS BLK 4PC",
+          "qty": 1,
+          "price": 22.39,
+          "category": "Supplies"
+        },
+        {
+          "upc": "76069501045",
+          "desc": "VEG CHOP SPINACH",
+          "qty": 1,
+          "price": 35.55,
+          "category": "Produce"
+        },
+        {
+          "upc": "2060042513",
+          "desc": "PD GINGER FRSH 28#",
+          "qty": 1,
+          "price": 31.4,
+          "category": "Produce"
+        },
+        {
+          "upc": "81009537357",
+          "desc": "GOAT CUBE B/I 15#",
+          "qty": 1,
+          "price": 97.45,
+          "category": "Protein"
+        },
+        {
+          "upc": "81009537357",
+          "desc": "GOAT CUBE B/I 15#",
+          "qty": 1,
+          "price": 97.45,
+          "category": "Protein"
+        },
+        {
+          "upc": "20790420000",
+          "desc": "LAMB LEG BNLS FRZ  AUS",
+          "qty": 40.48,
+          "price": 275.26,
+          "category": "Protein"
+        },
+        {
+          "upc": "20790420000",
+          "desc": "LAMB LEG BNLS FRZ  AUS",
+          "qty": 40.48,
+          "price": -4.86,
+          "category": "Protein"
+        },
+        {
+          "upc": "20790420000",
+          "desc": "LAMB LEG BNLS FRZ  AUS",
+          "qty": 40.12,
+          "price": 268,
+          "category": "Protein"
+        },
+        {
+          "upc": "20790420000",
+          "desc": "LAMB LEG BNLS FRZ  AUS",
+          "qty": 34.97,
+          "price": 233.6,
+          "category": "Protein"
+        },
+        {
+          "upc": "20790420000",
+          "desc": "LAMB LEG BNLS FRZ  AUS",
+          "qty": 35.01,
+          "price": 233.87,
+          "category": "Protein"
+        },
+        {
+          "upc": "76069502775",
+          "desc": "KIT PS BLK 4PC",
+          "qty": 1,
+          "price": 22.39,
+          "category": "Supplies"
+        },
+        {
+          "upc": "76069533507",
+          "desc": "CONT SOUP CMB 16Z",
+          "qty": 1,
+          "price": 31.99,
+          "category": "Supplies"
+        },
+        {
+          "upc": "76069533507",
+          "desc": "CONT SOUP CMB 16Z",
+          "qty": 1,
+          "price": 31.99,
+          "category": "Supplies"
+        },
+        {
+          "upc": "74504200010",
+          "desc": "BASMATI CHEF SECRT 40LB",
+          "qty": 1,
+          "price": 44.45,
+          "category": "Dry & Pantry"
+        },
+        {
+          "upc": "74504200010",
+          "desc": "BASMATI CHEF SECRT 40LB",
+          "qty": 1,
+          "price": 44.45,
+          "category": "Dry & Pantry"
+        },
+        {
+          "upc": "74504200010",
+          "desc": "BASMATI CHEF SECRT 40LB",
+          "qty": 1,
+          "price": 44.45,
+          "category": "Dry & Pantry"
+        },
+        {
+          "upc": "74504200010",
+          "desc": "BASMATI CHEF SECRT 40LB",
+          "qty": 1,
+          "price": 44.45,
+          "category": "Dry & Pantry"
+        },
+        {
+          "upc": "74504200010",
+          "desc": "BASMATI CHEF SECRT 40LB",
+          "qty": 1,
+          "price": 44.45,
+          "category": "Dry & Pantry"
+        },
+        {
+          "upc": "74504200010",
+          "desc": "BASMATI CHEF SECRT 40LB",
+          "qty": 1,
+          "price": 44.45,
+          "category": "Dry & Pantry"
+        },
+        {
+          "upc": "76069502775",
+          "desc": "KIT PS BLK 4PC",
+          "qty": 1,
+          "price": 22.39,
+          "category": "Supplies"
+        },
+        {
+          "upc": "2060042513",
+          "desc": "PD GINGER FRSH 28#",
+          "qty": 1,
+          "price": 31.4,
+          "category": "Produce"
+        },
+        {
+          "upc": "2060044146",
+          "desc": "PD GARLIC PEELED",
+          "qty": 1,
+          "price": 78.29,
+          "category": "Produce"
+        },
+        {
+          "upc": "2060044146",
+          "desc": "PD GARLIC PEELED",
+          "qty": 1,
+          "price": 78.29,
+          "category": "Produce"
+        }
+      ]
     }
   },
   "sysco": {
@@ -78843,5 +79217,5 @@
       "status": "open"
     }
   },
-  "lastUpdated": "2026-11-29T01:04:01.705Z"
+  "lastUpdated": "2026-11-30T01:06:41.381Z"
 }
