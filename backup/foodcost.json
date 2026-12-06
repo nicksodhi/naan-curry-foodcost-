@@ -49217,6 +49217,39 @@
           "category": "Dry & Pantry"
         }
       ]
+    },
+    "2026-12-04_27894": {
+      "invoiceNo": "27894",
+      "date": "2026-12-04",
+      "dateTime": "2026/12/04 3:33 pm",
+      "subTotal": 0,
+      "tax": 0,
+      "total": 0,
+      "items": [
+        {
+          "upc": "1496304718",
+          "desc": "PASTRYBAG ROLL 18\"",
+          "qty": 1,
+          "price": 21.06,
+          "category": "Supplies"
+        },
+        {
+          "upc": "1496304718",
+          "desc": "PASTRYBAG ROLL 18\"",
+          "qty": -1,
+          "price": -21.06,
+          "category": "Supplies"
+        }
+      ]
+    },
+    "2026-12-04_27807": {
+      "invoiceNo": "27807",
+      "date": "2026-12-04",
+      "dateTime": "2026/12/04 11:09 am",
+      "subTotal": null,
+      "tax": 0,
+      "total": 0,
+      "items": []
     }
   },
   "sysco": {
@@ -80850,6 +80883,96 @@
           "category": "Dry & Pantry"
         }
       ]
+    },
+    "4525843": {
+      "orderNo": "4525843",
+      "location": "St Rose",
+      "locationId": "017-974545",
+      "deliveryDate": "2026-12-04",
+      "total": 652.08,
+      "itemSum": 652.08,
+      "items": [
+        {
+          "supc": "1094663",
+          "name": "Onion Red Jumbo Bag",
+          "qty": 1,
+          "unitPrice": 11.51,
+          "total": 11.51,
+          "category": "Produce"
+        },
+        {
+          "supc": "3983194",
+          "name": "Potato Russet #2 6 Oz Minimum-sized Carton",
+          "qty": 1,
+          "unitPrice": 19.81,
+          "total": 19.81,
+          "category": "Produce"
+        },
+        {
+          "supc": "6935464",
+          "name": "Cream Heavy 40% Extended Shelf Life Stabilized",
+          "qty": 3,
+          "unitPrice": 41.36,
+          "total": 124.08,
+          "category": "Dairy"
+        },
+        {
+          "supc": "4676306",
+          "name": "Milk Whole Gallon",
+          "qty": 3,
+          "unitPrice": 17.58,
+          "total": 52.74,
+          "category": "Dairy"
+        },
+        {
+          "supc": "5231238",
+          "name": "Chicken Cvp Breast Boneless-skinless Random Jumbo Marinated",
+          "qty": 2,
+          "unitPrice": 50.18,
+          "total": 100.36,
+          "category": "Protein"
+        },
+        {
+          "supc": "0868459",
+          "name": "Chicken Cvp Leg Meat Boneless Skinless",
+          "qty": 2,
+          "unitPrice": 58.9,
+          "total": 117.8,
+          "category": "Protein"
+        },
+        {
+          "supc": "1803287",
+          "name": "Chicken Cvp Leg Quarter Small Halal",
+          "qty": 1,
+          "unitPrice": 34.51,
+          "total": 34.51,
+          "category": "Protein"
+        },
+        {
+          "supc": "4119079",
+          "name": "Oil Soybean Vegetable Pure",
+          "qty": 2,
+          "unitPrice": 43.78,
+          "total": 87.56,
+          "category": "Dry & Pantry"
+        },
+        {
+          "supc": "8379251",
+          "name": "Flour All Purpose Hotel & Restaurant Bleached",
+          "qty": 3,
+          "unitPrice": 9.45,
+          "total": 28.35,
+          "category": "Dry & Pantry"
+        },
+        {
+          "supc": "4062337",
+          "name": "Bean Garbanzo Fancy No Sulfite",
+          "qty": 2,
+          "unitPrice": 37.68,
+          "total": 75.36,
+          "category": "Dry & Pantry"
+        }
+      ]
     }
   },
   "imperial": {
@@ -81064,5 +81187,5 @@
       "status": "open"
     }
   },
-  "lastUpdated": "2026-12-05T01:03:52.745Z"
+  "lastUpdated": "2026-12-06T01:03:35.994Z"
 }
