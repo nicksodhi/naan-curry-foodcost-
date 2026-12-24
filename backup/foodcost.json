@@ -50904,6 +50904,191 @@
           "category": "Beverages"
         }
       ]
+    },
+    "2026-12-22_13010": {
+      "invoiceNo": "13010",
+      "date": "2026-12-22",
+      "dateTime": "2026/12/22 4:50 pm",
+      "subTotal": 1128.26,
+      "tax": 7.91,
+      "total": 1136.17,
+      "items": [
+        {
+          "upc": "4940500120",
+          "desc": "COLORING CLVER RED",
+          "qty": 1,
+          "price": 34.15,
+          "category": "Dry & Pantry"
+        },
+        {
+          "upc": "64708660460",
+          "desc": "GOAT CUBE B/I 15#",
+          "qty": 1,
+          "price": 97.39,
+          "category": "Protein"
+        },
+        {
+          "upc": "64708660460",
+          "desc": "GOAT CUBE B/I 15#",
+          "qty": 1,
+          "price": 97.39,
+          "category": "Protein"
+        },
+        {
+          "upc": "64708660460",
+          "desc": "GOAT CUBE B/I 15#",
+          "qty": 1,
+          "price": 97.39,
+          "category": "Protein"
+        },
+        {
+          "upc": "76069502312",
+          "desc": "LID S/TBL 1/2",
+          "qty": 1,
+          "price": 36.75,
+          "category": "Supplies"
+        },
+        {
+          "upc": "76069502316",
+          "desc": "PAN S/TBL 1/2 SHLW",
+          "qty": 1,
+          "price": 57.65,
+          "category": "Other"
+        },
+        {
+          "upc": "9437910130",
+          "desc": "ATHENA GRLD EGGPLN",
+          "qty": 1,
+          "price": 54.39,
+          "category": "Other"
+        },
+        {
+          "upc": "4900002468",
+          "desc": "COKE CLASSIC       16.9Z",
+          "qty": 1,
+          "price": 17.94,
+          "category": "Beverages"
+        },
+        {
+          "upc": "119791",
+          "desc": "(Coupon) COKE 16.9z",
+          "qty": 1,
+          "price": -1.65,
+          "category": "Beverages"
+        },
+        {
+          "upc": "4900002469",
+          "desc": "COKE DIET          16.9Z",
+          "qty": 1,
+          "price": 17.94,
+          "category": "Beverages"
+        },
+        {
+          "upc": "119791",
+          "desc": "(Coupon) COKE 16.9z",
+          "qty": 1,
+          "price": -1.65,
+          "category": "Beverages"
+        },
+        {
+          "upc": "76069500575",
+          "desc": "YOGURT PLN JF 32#",
+          "qty": 1,
+          "price": 37.3,
+          "category": "Dairy"
+        },
+        {
+          "upc": "76069500575",
+          "desc": "YOGURT PLN JF 32#",
+          "qty": 1,
+          "price": 37.3,
+          "category": "Dairy"
+        },
+        {
+          "upc": "76069500575",
+          "desc": "YOGURT PLN JF 32#",
+          "qty": 1,
+          "price": 37.3,
+          "category": "Dairy"
+        },
+        {
+          "upc": "76069500575",
+          "desc": "YOGURT PLN JF 32#",
+          "qty": 1,
+          "price": 37.3,
+          "category": "Dairy"
+        },
+        {
+          "upc": "76069500575",
+          "desc": "YOGURT PLN JF 32#",
+          "qty": 1,
+          "price": 37.3,
+          "category": "Dairy"
+        },
+        {
+          "upc": "76069500575",
+          "desc": "YOGURT PLN JF 32#",
+          "qty": -1,
+          "price": -37.3,
+          "category": "Dairy"
+        },
+        {
+          "upc": "850069308315",
+          "desc": "PD PPR SERRANO CS",
+          "qty": 1,
+          "price": 53.39,
+          "category": "Produce"
+        },
+        {
+          "upc": "2060044146",
+          "desc": "PD GARLIC PEELED",
+          "qty": 2,
+          "price": 156.58,
+          "category": "Produce"
+        },
+        {
+          "upc": "74504200010",
+          "desc": "BASMATI CHEF SECRT 40LB",
+          "qty": 1,
+          "price": 44.45,
+          "category": "Dry & Pantry"
+        },
+        {
+          "upc": "74504200010",
+          "desc": "BASMATI CHEF SECRT 40LB",
+          "qty": 1,
+          "price": 44.45,
+          "category": "Dry & Pantry"
+        },
+        {
+          "upc": "74504200010",
+          "desc": "BASMATI CHEF SECRT 40LB",
+          "qty": 1,
+          "price": 44.45,
+          "category": "Dry & Pantry"
+        },
+        {
+          "upc": "74504200010",
+          "desc": "BASMATI CHEF SECRT 40LB",
+          "qty": 1,
+          "price": 44.45,
+          "category": "Dry & Pantry"
+        },
+        {
+          "upc": "74504200010",
+          "desc": "BASMATI CHEF SECRT 40LB",
+          "qty": 1,
+          "price": 44.45,
+          "category": "Dry & Pantry"
+        },
+        {
+          "upc": "5900041556",
+          "desc": "FLOUR GOLDN TEMPLE 2/20#",
+          "qty": 1,
+          "price": 39.15,
+          "category": "Dry & Pantry"
+        }
+      ]
     }
   },
   "sysco": {
@@ -86197,5 +86382,5 @@
       "status": "open"
     }
   },
-  "lastUpdated": "2026-12-23T01:04:16.298Z"
+  "lastUpdated": "2026-12-24T01:06:02.607Z"
 }
