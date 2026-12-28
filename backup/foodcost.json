@@ -51501,6 +51501,540 @@
           "category": "Dry & Pantry"
         }
       ]
+    },
+    "2026-12-26_524": {
+      "invoiceNo": "524",
+      "date": "2026-12-26",
+      "dateTime": "2026/12/26 4:03 pm",
+      "subTotal": 898.21,
+      "tax": 13.93,
+      "total": 912.14,
+      "items": [
+        {
+          "upc": "75188498262",
+          "desc": "OIL WHIRL LIQ BTR  1GAL",
+          "qty": 1,
+          "price": 60.77,
+          "category": "Dry & Pantry"
+        },
+        {
+          "upc": "2060042647",
+          "desc": "PD HRB MINT",
+          "qty": 1,
+          "price": 5.85,
+          "category": "Produce"
+        },
+        {
+          "upc": "2060042647",
+          "desc": "PD HRB MINT",
+          "qty": 1,
+          "price": 5.85,
+          "category": "Produce"
+        },
+        {
+          "upc": "851768002115",
+          "desc": "PD PPR BELL GREEN",
+          "qty": 1,
+          "price": 21.15,
+          "category": "Produce"
+        },
+        {
+          "upc": "7127035817",
+          "desc": "CHZ PANEER LOAF    5#",
+          "qty": 1,
+          "price": 86.95,
+          "category": "Dairy"
+        },
+        {
+          "upc": "2060044146",
+          "desc": "PD GARLIC PEELED",
+          "qty": 1,
+          "price": 78.29,
+          "category": "Produce"
+        },
+        {
+          "upc": "76069501855",
+          "desc": "KIT PS BLK 6PC",
+          "qty": 1,
+          "price": 24.49,
+          "category": "Supplies"
+        },
+        {
+          "upc": "76069501855",
+          "desc": "KIT PS BLK 6PC",
+          "qty": 1,
+          "price": 24.49,
+          "category": "Supplies"
+        },
+        {
+          "upc": "76069503013",
+          "desc": "BAG HNDL WH13X7X17",
+          "qty": 1,
+          "price": 68.35,
+          "category": "Supplies"
+        },
+        {
+          "upc": "76069500923",
+          "desc": "TOM PUREE 1.06 CQ",
+          "qty": 1,
+          "price": 35.49,
+          "category": "Dry & Pantry"
+        },
+        {
+          "upc": "79680038600",
+          "desc": "FLOUR H&R WINGOLD  25#",
+          "qty": 1,
+          "price": 9.09,
+          "category": "Dry & Pantry"
+        },
+        {
+          "upc": "79680038600",
+          "desc": "FLOUR H&R WINGOLD  25#",
+          "qty": 1,
+          "price": 9.09,
+          "category": "Dry & Pantry"
+        },
+        {
+          "upc": "79680038600",
+          "desc": "FLOUR H&R WINGOLD  25#",
+          "qty": 1,
+          "price": 9.09,
+          "category": "Dry & Pantry"
+        },
+        {
+          "upc": "79680038600",
+          "desc": "FLOUR H&R WINGOLD  25#",
+          "qty": 1,
+          "price": 9.09,
+          "category": "Dry & Pantry"
+        },
+        {
+          "upc": "76069501855",
+          "desc": "KIT PS BLK 6PC",
+          "qty": 1,
+          "price": 24.49,
+          "category": "Supplies"
+        },
+        {
+          "upc": "76069501855",
+          "desc": "KIT PS BLK 6PC",
+          "qty": 1,
+          "price": 24.49,
+          "category": "Supplies"
+        },
+        {
+          "upc": "64708660460",
+          "desc": "GOAT CUBE B/I 15#",
+          "qty": 1,
+          "price": 98.45,
+          "category": "Protein"
+        },
+        {
+          "upc": "64708660460",
+          "desc": "GOAT CUBE B/I 15#",
+          "qty": 1,
+          "price": 98.45,
+          "category": "Protein"
+        },
+        {
+          "upc": "64708660460",
+          "desc": "GOAT CUBE B/I 15#",
+          "qty": -1,
+          "price": -98.45,
+          "category": "Protein"
+        },
+        {
+          "upc": "64708660460",
+          "desc": "GOAT CUBE B/I 15#",
+          "qty": 1,
+          "price": 98.45,
+          "category": "Protein"
+        },
+        {
+          "upc": "20772000000",
+          "desc": "CHX P-WING JMB",
+          "qty": 40,
+          "price": 67.6,
+          "category": "Protein"
+        },
+        {
+          "upc": "20776580000",
+          "desc": "CHX LEG MEAT JMB",
+          "qty": 40,
+          "price": 61.2,
+          "category": "Protein"
+        },
+        {
+          "upc": "76069502990",
+          "desc": "CRM WHP 40% JF 64Z",
+          "qty": 1,
+          "price": 41.39,
+          "category": "Other"
+        },
+        {
+          "upc": "7911710101",
+          "desc": "MILK WHL GAL GS/AN",
+          "qty": 1,
+          "price": 17.05,
+          "category": "Dairy"
+        },
+        {
+          "upc": "7911710101",
+          "desc": "MILK WHL GAL GS/AN",
+          "qty": 1,
+          "price": 17.05,
+          "category": "Dairy"
+        }
+      ]
+    },
+    "2026-12-26_2955": {
+      "invoiceNo": "2955",
+      "date": "2026-12-26",
+      "dateTime": "2026/12/26 2:03 pm",
+      "subTotal": 1781.57,
+      "tax": 13.59,
+      "total": 1795.16,
+      "items": [
+        {
+          "upc": "70737504050",
+          "desc": "PD MELON CANT",
+          "qty": 1,
+          "price": 48.36,
+          "category": "Produce"
+        },
+        {
+          "upc": "76069501855",
+          "desc": "KIT PS BLK 6PC",
+          "qty": 1,
+          "price": 24.49,
+          "category": "Supplies"
+        },
+        {
+          "upc": "76069501855",
+          "desc": "KIT PS BLK 6PC",
+          "qty": 1,
+          "price": 24.49,
+          "category": "Supplies"
+        },
+        {
+          "upc": "76069500868",
+          "desc": "CHZ JACK/CHED SHRD 5#",
+          "qty": 1,
+          "price": 40.05,
+          "category": "Dairy"
+        },
+        {
+          "upc": "76069533508",
+          "desc": "CONT SOUP CMB 24Z",
+          "qty": 1,
+          "price": 46.35,
+          "category": "Supplies"
+        },
+        {
+          "upc": "76069533508",
+          "desc": "CONT SOUP CMB 24Z",
+          "qty": 1,
+          "price": 46.35,
+          "category": "Supplies"
+        },
+        {
+          "upc": "76069533508",
+          "desc": "CONT SOUP CMB 24Z",
+          "qty": -1,
+          "price": -46.35,
+          "category": "Supplies"
+        },
+        {
+          "upc": "20790420000",
+          "desc": "LAMB LEG BNLS FRZ  AUS",
+          "qty": 39.59,
+          "price": 256.94,
+          "category": "Protein"
+        },
+        {
+          "upc": "20790420000",
+          "desc": "LAMB LEG BNLS FRZ  AUS",
+          "qty": 39.59,
+          "price": -3.96,
+          "category": "Protein"
+        },
+        {
+          "upc": "20790420000",
+          "desc": "LAMB LEG BNLS FRZ  AUS",
+          "qty": 41.93,
+          "price": 267.93,
+          "category": "Protein"
+        },
+        {
+          "upc": "20790420000",
+          "desc": "LAMB LEG BNLS FRZ  AUS",
+          "qty": 51.01,
+          "price": 325.95,
+          "category": "Protein"
+        },
+        {
+          "upc": "20790420000",
+          "desc": "LAMB LEG BNLS FRZ  AUS",
+          "qty": 41.22,
+          "price": 263.4,
+          "category": "Protein"
+        },
+        {
+          "upc": "76069533507",
+          "desc": "CONT SOUP CMB 16Z",
+          "qty": 1,
+          "price": 33.45,
+          "category": "Supplies"
+        },
+        {
+          "upc": "76069533507",
+          "desc": "CONT SOUP CMB 16Z",
+          "qty": 1,
+          "price": 33.45,
+          "category": "Supplies"
+        },
+        {
+          "upc": "4900005847",
+          "desc": "DIET COKE          12Z",
+          "qty": 1,
+          "price": 21.8,
+          "category": "Beverages"
+        },
+        {
+          "upc": "76069501473",
+          "desc": "BEAN GARBANZO CQ   #10",
+          "qty": 1,
+          "price": 34.15,
+          "category": "Dry & Pantry"
+        },
+        {
+          "upc": "20790880000",
+          "desc": "CHX LEG QTR JMB",
+          "qty": 40,
+          "price": 30.4,
+          "category": "Protein"
+        },
+        {
+          "upc": "20772000000",
+          "desc": "CHX P-WING JMB",
+          "qty": 40,
+          "price": 67.6,
+          "category": "Protein"
+        },
+        {
+          "upc": "20790420000",
+          "desc": "LAMB LEG BNLS FRZ  AUS",
+          "qty": 38.58,
+          "price": 246.53,
+          "category": "Protein"
+        },
+        {
+          "upc": "7800080469",
+          "desc": "DR PEPPER 12Z      36PK",
+          "qty": 1,
+          "price": 20.19,
+          "category": "Produce"
+        }
+      ]
+    },
+    "2026-12-26_9127": {
+      "invoiceNo": "9127",
+      "date": "2026-12-26",
+      "dateTime": "2026/12/26 9:16 am",
+      "subTotal": 1123.01,
+      "tax": 9.74,
+      "total": 1132.75,
+      "items": [
+        {
+          "upc": "2060042606",
+          "desc": "PD CAUL 1CT",
+          "qty": 1,
+          "price": 28.55,
+          "category": "Produce"
+        },
+        {
+          "upc": "76069502775",
+          "desc": "KIT PS BLK 4PC",
+          "qty": 1,
+          "price": 23.25,
+          "category": "Supplies"
+        },
+        {
+          "upc": "76069502775",
+          "desc": "KIT PS BLK 4PC",
+          "qty": 1,
+          "price": 23.25,
+          "category": "Supplies"
+        },
+        {
+          "upc": "76069502775",
+          "desc": "KIT PS BLK 4PC",
+          "qty": 1,
+          "price": 23.25,
+          "category": "Supplies"
+        },
+        {
+          "upc": "76069502775",
+          "desc": "KIT PS BLK 4PC",
+          "qty": 1,
+          "price": 23.25,
+          "category": "Supplies"
+        },
+        {
+          "upc": "7127035817",
+          "desc": "CHZ PANEER LOAF    5#",
+          "qty": 1,
+          "price": 86.95,
+          "category": "Dairy"
+        },
+        {
+          "upc": "7127035817",
+          "desc": "CHZ PANEER LOAF    5#",
+          "qty": -1,
+          "price": -86.95,
+          "category": "Dairy"
+        },
+        {
+          "upc": "7127035817",
+          "desc": "CHZ PANEER LOAF    5#",
+          "qty": 3,
+          "price": 260.85,
+          "category": "Dairy"
+        },
+        {
+          "upc": "2060042708",
+          "desc": "PD PPR BELL GREEN",
+          "qty": 1,
+          "price": 21.15,
+          "category": "Produce"
+        },
+        {
+          "upc": "7911710101",
+          "desc": "MILK WHL GAL GS/AN",
+          "qty": 1,
+          "price": 17.05,
+          "category": "Dairy"
+        },
+        {
+          "upc": "79680038600",
+          "desc": "FLOUR H&R WINGOLD  25#",
+          "qty": 1,
+          "price": 9.09,
+          "category": "Dry & Pantry"
+        },
+        {
+          "upc": "79680038600",
+          "desc": "FLOUR H&R WINGOLD  25#",
+          "qty": 1,
+          "price": 9.09,
+          "category": "Dry & Pantry"
+        },
+        {
+          "upc": "85005170518",
+          "desc": "PD GINGER FRSH 28#",
+          "qty": 1,
+          "price": 27.59,
+          "category": "Produce"
+        },
+        {
+          "upc": "2060042727",
+          "desc": "PD POTATO 90 CT",
+          "qty": 1,
+          "price": 23.99,
+          "category": "Produce"
+        },
+        {
+          "upc": "2060044146",
+          "desc": "PD GARLIC PEELED",
+          "qty": 1,
+          "price": 78.29,
+          "category": "Produce"
+        },
+        {
+          "upc": "76069500575",
+          "desc": "YOGURT PLN JF 32#",
+          "qty": 2,
+          "price": 74.3,
+          "category": "Dairy"
+        },
+        {
+          "upc": "76069502007",
+          "desc": "FZ VEG BROC FLORET 12/2LB",
+          "qty": 1,
+          "price": 25.15,
+          "category": "Frozen"
+        },
+        {
+          "upc": "81013324911",
+          "desc": "PD SPINACH CLEAN",
+          "qty": 1,
+          "price": 16.19,
+          "category": "Produce"
+        },
+        {
+          "upc": "76069502775",
+          "desc": "KIT PS BLK 4PC",
+          "qty": 1,
+          "price": 23.25,
+          "category": "Supplies"
+        },
+        {
+          "upc": "76069501045",
+          "desc": "VEG CHOP SPINACH",
+          "qty": 1,
+          "price": 35.19,
+          "category": "Produce"
+        },
+        {
+          "upc": "2057177595",
+          "desc": "CHX THIGH BNLS MAR 40#",
+          "qty": 1,
+          "price": 69.35,
+          "category": "Protein"
+        },
+        {
+          "upc": "2057177595",
+          "desc": "CHX THIGH BNLS MAR 40#",
+          "qty": 1,
+          "price": 69.35,
+          "category": "Protein"
+        },
+        {
+          "upc": "20770880000",
+          "desc": "CHX LEG QTR SMALL",
+          "qty": 40,
+          "price": 30,
+          "category": "Protein"
+        },
+        {
+          "upc": "20772320000",
+          "desc": "CHX BRST JMB",
+          "qty": 40,
+          "price": 64.4,
+          "category": "Protein"
+        },
+        {
+          "upc": "20772320000",
+          "desc": "CHX BRST JMB",
+          "qty": 40,
+          "price": 64.4,
+          "category": "Protein"
+        },
+        {
+          "upc": "76069502990",
+          "desc": "CRM WHP 40% JF 64Z",
+          "qty": 1,
+          "price": 41.39,
+          "category": "Other"
+        },
+        {
+          "upc": "76069502990",
+          "desc": "CRM WHP 40% JF 64Z",
+          "qty": 1,
+          "price": 41.39,
+          "category": "Other"
+        }
+      ]
     }
   },
   "sysco": {
@@ -87282,5 +87816,5 @@
       "status": "open"
     }
   },
-  "lastUpdated": "2026-12-27T04:57:11.830Z"
+  "lastUpdated": "2026-12-28T01:06:40.458Z"
 }
