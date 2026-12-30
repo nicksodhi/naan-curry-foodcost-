@@ -52035,6 +52035,177 @@
           "category": "Other"
         }
       ]
+    },
+    "2026-12-28_9287": {
+      "invoiceNo": "9287",
+      "date": "2026-12-28",
+      "dateTime": "2026/12/28 7:29 am",
+      "subTotal": 908.88,
+      "tax": 0,
+      "total": 908.88,
+      "items": [
+        {
+          "upc": "76069501045",
+          "desc": "VEG CHOP SPINACH",
+          "qty": 1,
+          "price": 35.19,
+          "category": "Produce"
+        },
+        {
+          "upc": "64708660460",
+          "desc": "GOAT CUBE B/I 15#",
+          "qty": 1,
+          "price": 98.45,
+          "category": "Protein"
+        },
+        {
+          "upc": "64708660460",
+          "desc": "GOAT CUBE B/I 15#",
+          "qty": 1,
+          "price": 98.45,
+          "category": "Protein"
+        },
+        {
+          "upc": "85005170518",
+          "desc": "PD GINGER FRSH 28#",
+          "qty": 1,
+          "price": 27.75,
+          "category": "Produce"
+        },
+        {
+          "upc": "79625270118",
+          "desc": "CHZ PANEER 4/5#",
+          "qty": 1,
+          "price": 80.89,
+          "category": "Dairy"
+        },
+        {
+          "upc": "76069500575",
+          "desc": "YOGURT PLN JF 32#",
+          "qty": 1,
+          "price": 37.15,
+          "category": "Dairy"
+        },
+        {
+          "upc": "76069500575",
+          "desc": "YOGURT PLN JF 32#",
+          "qty": 1,
+          "price": 37.15,
+          "category": "Dairy"
+        },
+        {
+          "upc": "76069500575",
+          "desc": "YOGURT PLN JF 32#",
+          "qty": 1,
+          "price": 37.15,
+          "category": "Dairy"
+        },
+        {
+          "upc": "76069500575",
+          "desc": "YOGURT PLN JF 32#",
+          "qty": 1,
+          "price": 37.15,
+          "category": "Dairy"
+        },
+        {
+          "upc": "76069500575",
+          "desc": "YOGURT PLN JF 32#",
+          "qty": 1,
+          "price": 37.15,
+          "category": "Dairy"
+        },
+        {
+          "upc": "76069500575",
+          "desc": "YOGURT PLN JF 32#",
+          "qty": 1,
+          "price": 37.15,
+          "category": "Dairy"
+        },
+        {
+          "upc": "4900003555",
+          "desc": "COKE CLASSIC       16.9Z",
+          "qty": 1,
+          "price": 17.94,
+          "category": "Beverages"
+        },
+        {
+          "upc": "119791",
+          "desc": "(Coupon) COKE 16.9z",
+          "qty": 1,
+          "price": -1.65,
+          "category": "Beverages"
+        },
+        {
+          "upc": "4900003555",
+          "desc": "COKE CLASSIC       16.9Z",
+          "qty": 1,
+          "price": 17.94,
+          "category": "Beverages"
+        },
+        {
+          "upc": "119791",
+          "desc": "(Coupon) COKE 16.9z",
+          "qty": 1,
+          "price": -1.65,
+          "category": "Beverages"
+        },
+        {
+          "upc": "7929816900",
+          "desc": "EVIAN WATER PET    500ML",
+          "qty": 1,
+          "price": 20,
+          "category": "Beverages"
+        },
+        {
+          "upc": "7929816900",
+          "desc": "EVIAN WATER PET    500ML",
+          "qty": 1,
+          "price": 20,
+          "category": "Beverages"
+        },
+        {
+          "upc": "4900002469",
+          "desc": "COKE DIET          16.9Z",
+          "qty": 1,
+          "price": 17.94,
+          "category": "Beverages"
+        },
+        {
+          "upc": "119791",
+          "desc": "(Coupon) COKE 16.9z",
+          "qty": 1,
+          "price": -1.65,
+          "category": "Beverages"
+        },
+        {
+          "upc": "4900002469",
+          "desc": "COKE DIET          16.9Z",
+          "qty": 1,
+          "price": 17.94,
+          "category": "Beverages"
+        },
+        {
+          "upc": "119791",
+          "desc": "(Coupon) COKE 16.9z",
+          "qty": 1,
+          "price": -1.65,
+          "category": "Beverages"
+        },
+        {
+          "upc": "74504214401",
+          "desc": "RICE BASMATI ROYAL 40#",
+          "qty": 4,
+          "price": 161.8,
+          "category": "Dry & Pantry"
+        },
+        {
+          "upc": "2060044146",
+          "desc": "PD GARLIC PEELED",
+          "qty": 1,
+          "price": 78.29,
+          "category": "Produce"
+        }
+      ]
     }
   },
   "sysco": {
@@ -87879,6 +88050,232 @@
         }
       ]
     },
+    "4567805": {
+      "orderNo": "4567805",
+      "location": "The Strip",
+      "locationId": "017-974544",
+      "deliveryDate": "2026-12-28",
+      "total": 1592.57,
+      "itemSum": 1592.57,
+      "items": [
+        {
+          "supc": "1094721",
+          "name": "Onion Yellow Jumbo Bag",
+          "qty": 2,
+          "unitPrice": 17.77,
+          "total": 35.54,
+          "category": "Produce"
+        },
+        {
+          "supc": "3983194",
+          "name": "Potato Russet #2 6 Oz Minimum-sized Carton",
+          "qty": 2,
+          "unitPrice": 19.11,
+          "total": 38.22,
+          "category": "Produce"
+        },
+        {
+          "supc": "1243724",
+          "name": "Cauliflower Cello Wrapped Fresh",
+          "qty": 2,
+          "unitPrice": 31.73,
+          "total": 63.46,
+          "category": "Produce"
+        },
+        {
+          "supc": "7350788",
+          "name": "Onion Green Iceless",
+          "qty": 1,
+          "unitPrice": 20.93,
+          "total": 20.93,
+          "category": "Produce"
+        },
+        {
+          "supc": "1910231",
+          "name": "Pepper Green Bell Choice Fresh",
+          "qty": 1,
+          "unitPrice": 30.95,
+          "total": 30.95,
+          "category": "Produce"
+        },
+        {
+          "supc": "2252013",
+          "name": "Lemon Choice Fresh",
+          "qty": 1,
+          "unitPrice": 34.67,
+          "total": 34.67,
+          "category": "Produce"
+        },
+        {
+          "supc": "2037125",
+          "name": "Mint Fresh Herb",
+          "qty": 2,
+          "unitPrice": 8.2,
+          "total": 16.4,
+          "category": "Produce"
+        },
+        {
+          "supc": "9903289",
+          "name": "Cilantro Fresh Iceless",
+          "qty": 1,
+          "unitPrice": 24.81,
+          "total": 24.81,
+          "category": "Produce"
+        },
+        {
+          "supc": "7007376",
+          "name": "Pepper Serrano Util",
+          "qty": 1,
+          "unitPrice": 58.14,
+          "total": 58.14,
+          "category": "Produce"
+        },
+        {
+          "supc": "7410640",
+          "name": "Cucumber Select Fresh",
+          "qty": 1,
+          "unitPrice": 7.81,
+          "total": 7.81,
+          "category": "Produce"
+        },
+        {
+          "supc": "6935464",
+          "name": "Cream Heavy 40% Extended Shelf Life Stabilized",
+          "qty": 10,
+          "unitPrice": 40.43,
+          "total": 404.3,
+          "category": "Dairy"
+        },
+        {
+          "supc": "4676306",
+          "name": "Milk Whole Gallon",
+          "qty": 6,
+          "unitPrice": 18.71,
+          "total": 112.26,
+          "category": "Dairy"
+        },
+        {
+          "supc": "0868459",
+          "name": "Chicken Cvp Leg Meat Boneless Skinless",
+          "qty": 2,
+          "unitPrice": 57.03,
+          "total": 114.06,
+          "category": "Protein"
+        },
+        {
+          "supc": "5106388",
+          "name": "Shrimp White Peeled And Deveined Tail-off 16/20 Count",
+          "qty": 1,
+          "unitPrice": 62.4,
+          "total": 62.4,
+          "category": "Protein"
+        },
+        {
+          "supc": "0496671",
+          "name": "Tilapia Fillet Boneless Skinless Iqf 3-5 Ounce",
+          "qty": 1,
+          "unitPrice": 27.89,
+          "total": 27.89,
+          "category": "Protein"
+        },
+        {
+          "supc": "3960200",
+          "name": "Vegetable Mix 4-way",
+          "qty": 1,
+          "unitPrice": 31.01,
+          "total": 31.01,
+          "category": "Frozen"
+        },
+        {
+          "supc": "3355757",
+          "name": "Butter-it Alternative Liquid Zero Trans Fat",
+          "qty": 1,
+          "unitPrice": 33.23,
+          "total": 33.23,
+          "category": "Dry & Pantry"
+        },
+        {
+          "supc": "4119079",
+          "name": "Oil Soybean Vegetable Pure",
+          "qty": 2,
+          "unitPrice": 41.62,
+          "total": 83.24,
+          "category": "Dry & Pantry"
+        },
+        {
+          "supc": "4518403",
+          "name": "Shortening Fry Liquid Clear Zero Trans Fat",
+          "qty": 2,
+          "unitPrice": 35.52,
+          "total": 71.04,
+          "category": "Dry & Pantry"
+        },
+        {
+          "supc": "2638660",
+          "name": "Paste Chili Ground Sambal Oelek",
+          "qty": 1,
+          "unitPrice": 38.72,
+          "total": 38.72,
+          "category": "Dry & Pantry"
+        },
+        {
+          "supc": "8379251",
+          "name": "Flour All Purpose Hotel & Restaurant Bleached",
+          "qty": 10,
+          "unitPrice": 9.41,
+          "total": 94.1,
+          "category": "Dry & Pantry"
+        },
+        {
+          "supc": "4014684",
+          "name": "Flour Wheat Whole Stone Ground",
+          "qty": 1,
+          "unitPrice": 16.64,
+          "total": 16.64,
+          "category": "Dry & Pantry"
+        },
+        {
+          "supc": "5087572",
+          "name": "Sugar Granulated Extra Fine Cane",
+          "qty": 1,
+          "unitPrice": 20.6,
+          "total": 20.6,
+          "category": "Dry & Pantry"
+        },
+        {
+          "supc": "4564894",
+          "name": "Salt Granulated Plain",
+          "qty": 1,
+          "unitPrice": 12.84,
+          "total": 12.84,
+          "category": "Dry & Pantry"
+        },
+        {
+          "supc": "4062337",
+          "name": "Bean Garbanzo Fancy No Sulfite",
+          "qty": 2,
+          "unitPrice": 31.47,
+          "total": 62.94,
+          "category": "Dry & Pantry"
+        },
+        {
+          "supc": "8461087",
+          "name": "Detergent Pot And Pan Liquid Pink Ready To Use",
+          "qty": 1,
+          "unitPrice": 36.75,
+          "total": 36.75,
+          "category": "Other"
+        },
+        {
+          "supc": "0616526",
+          "name": "Degreaser Heavy Duty Ready-to-use",
+          "qty": 1,
+          "unitPrice": 39.62,
+          "total": 39.62,
+          "category": "Other"
+        }
+      ]
+    },
     "4568302": {
       "orderNo": "4568302",
       "location": "St Rose",
@@ -88480,5 +88877,5 @@
       "status": "open"
     }
   },
-  "lastUpdated": "2026-12-29T01:04:07.739Z"
+  "lastUpdated": "2026-12-30T01:03:32.661Z"
 }
