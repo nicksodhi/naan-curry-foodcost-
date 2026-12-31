@@ -52206,6 +52206,170 @@
           "category": "Produce"
         }
       ]
+    },
+    "2026-12-29_13738": {
+      "invoiceNo": "13738",
+      "date": "2026-12-29",
+      "dateTime": "2026/12/29 11:58 am",
+      "subTotal": 724.08,
+      "tax": 1.66,
+      "total": 725.74,
+      "items": [
+        {
+          "upc": "4940500507",
+          "desc": "COLORING EGG YELOW",
+          "qty": 1,
+          "price": 28.79,
+          "category": "Dry & Pantry"
+        },
+        {
+          "upc": "4940500509",
+          "desc": "COLORING LEM YELOW",
+          "qty": 1,
+          "price": 30.39,
+          "category": "Dry & Pantry"
+        },
+        {
+          "upc": "79625270118",
+          "desc": "CHZ PANEER 4/5#",
+          "qty": 1,
+          "price": 80.89,
+          "category": "Dairy"
+        },
+        {
+          "upc": "84046513269",
+          "desc": "PD MICRO FWR ORCHD",
+          "qty": 1,
+          "price": 9.75,
+          "category": "Produce"
+        },
+        {
+          "upc": "84046513269",
+          "desc": "PD MICRO FWR ORCHD",
+          "qty": 1,
+          "price": 9.75,
+          "category": "Produce"
+        },
+        {
+          "upc": "76069501045",
+          "desc": "VEG CHOP SPINACH",
+          "qty": 1,
+          "price": 35.19,
+          "category": "Produce"
+        },
+        {
+          "upc": "76069500575",
+          "desc": "YOGURT PLN JF 32#",
+          "qty": 1,
+          "price": 37.15,
+          "category": "Dairy"
+        },
+        {
+          "upc": "76069500575",
+          "desc": "YOGURT PLN JF 32#",
+          "qty": 1,
+          "price": 37.15,
+          "category": "Dairy"
+        },
+        {
+          "upc": "76069500575",
+          "desc": "YOGURT PLN JF 32#",
+          "qty": 1,
+          "price": 37.15,
+          "category": "Dairy"
+        },
+        {
+          "upc": "76069500575",
+          "desc": "YOGURT PLN JF 32#",
+          "qty": 1,
+          "price": 37.15,
+          "category": "Dairy"
+        },
+        {
+          "upc": "8938509718251",
+          "desc": "FILM 18X2000",
+          "qty": 1,
+          "price": 19.79,
+          "category": "Supplies"
+        },
+        {
+          "upc": "4900005847",
+          "desc": "DIET COKE          12Z",
+          "qty": 1,
+          "price": 21.8,
+          "category": "Beverages"
+        },
+        {
+          "upc": "4900005847",
+          "desc": "DIET COKE          12Z",
+          "qty": 1,
+          "price": 21.8,
+          "category": "Beverages"
+        },
+        {
+          "upc": "4900005848",
+          "desc": "SPRITE             12Z",
+          "qty": 1,
+          "price": 21.65,
+          "category": "Beverages"
+        },
+        {
+          "upc": "4900005848",
+          "desc": "SPRITE             12Z",
+          "qty": 1,
+          "price": 21.65,
+          "category": "Beverages"
+        },
+        {
+          "upc": "4900005846",
+          "desc": "COKE CLASSIC       12Z",
+          "qty": 1,
+          "price": 21.49,
+          "category": "Beverages"
+        },
+        {
+          "upc": "4900005846",
+          "desc": "COKE CLASSIC       12Z",
+          "qty": 1,
+          "price": 21.49,
+          "category": "Beverages"
+        },
+        {
+          "upc": "74504200140",
+          "desc": "RICE BASMATI ROYAL 40#",
+          "qty": 1,
+          "price": 40.45,
+          "category": "Dry & Pantry"
+        },
+        {
+          "upc": "74504200140",
+          "desc": "RICE BASMATI ROYAL 40#",
+          "qty": 1,
+          "price": 40.45,
+          "category": "Dry & Pantry"
+        },
+        {
+          "upc": "64708660460",
+          "desc": "GOAT CUBE B/I 15#",
+          "qty": 1,
+          "price": 98.45,
+          "category": "Protein"
+        },
+        {
+          "upc": "76069502007",
+          "desc": "FZ VEG BROC FLORET 12/2LB",
+          "qty": 1,
+          "price": 25.15,
+          "category": "Frozen"
+        },
+        {
+          "upc": "85176800280",
+          "desc": "PD ORANGE 56CT",
+          "qty": 1,
+          "price": 26.55,
+          "category": "Produce"
+        }
+      ]
     }
   },
   "sysco": {
@@ -88877,5 +89041,5 @@
       "status": "open"
     }
   },
-  "lastUpdated": "2026-12-30T01:03:32.661Z"
+  "lastUpdated": "2026-12-31T01:03:21.995Z"
 }
